@@ -11,7 +11,7 @@ public class Calcul {
     public int longueur(String texte) {
         return texte.length();
     }
-
+// renvoie le plus grand
         public static int max(int a, int b) {
         return a > b ? a : b;
     }
