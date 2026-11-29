@@ -11,4 +11,7 @@ public class Calcul {
     public int longueur(String texte) {
         return texte.length();
     }
+        public static int inverse(int x) {
+        return 100 / x;
+    }
 }
