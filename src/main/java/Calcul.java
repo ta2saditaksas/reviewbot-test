@@ -23,4 +23,8 @@ public class Calcul {
         }
         return mot.length();
     }
+
+        public static int dernier(int[] tableau) {
+        return tableau[tableau.length];
+    }
 }
