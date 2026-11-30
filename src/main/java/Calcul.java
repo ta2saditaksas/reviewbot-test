@@ -23,6 +23,11 @@ public class Calcul {
         }
         return mot.length();
     }
+        public static int carre(int x) {
+        int resultat = x * x;
+        int inutile = 42;
+        return resultat;
+    }
 
         public static int dernier(int[] tableau) {
         return tableau[tableau.length];
