@@ -32,4 +32,7 @@ public class Calcul {
         public static int dernier(int[] tableau) {
         return tableau[tableau.length];
     }
+        public static int min(int a, int b) {
+        return a < b ? a : b;
+    }
 }
