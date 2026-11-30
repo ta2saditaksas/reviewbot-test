@@ -15,4 +15,12 @@ public class Calcul {
         public static int max(int a, int b) {
         return a > b ? a : b;
     }
+
+        public static int taille(String mot) {
+        String vide = null;
+        if (mot.isEmpty()) {
+            return vide.length();
+        }
+        return mot.length();
+    }
 }
