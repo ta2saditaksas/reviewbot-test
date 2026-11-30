@@ -26,7 +26,8 @@ public class Calcul {
         public static int carre(int x) {
         int resultat = x * x;
         int inutile = 42;
-        return resultat;
+            int res=5 ; 
+        return inutile;
     }
 
         public static int dernier(int[] tableau) {
